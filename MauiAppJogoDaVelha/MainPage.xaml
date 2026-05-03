@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="MauiAppJogoDaVelha.MainPage">
+             x:Class="MauiAppJogoDaVelha.Views.MainPage">
 
     <ContentPage.Background>
         <!-- Layout Verde e Amarelo -->
@@ -31,23 +31,24 @@
                VerticalOptions="Center" FontSize="32" TextColor="Black" />
 
         <!-- Tabuleiro -->
-        <Button x:Name="btn10" Grid.Row="1" Grid.Column="0" Clicked="Button_Clicked" />
-        <Button x:Name="btn11" Grid.Row="1" Grid.Column="1" Clicked="Button_Clicked" />
-        <Button x:Name="btn12" Grid.Row="1" Grid.Column="2" Clicked="Button_Clicked" />
+        <Button Grid.Row="1" Grid.Column="0" Text="{Binding TextoBotao1}" Command="{Binding FazerJogadaCommand}" CommandParameter="0,0" />
+        <Button Grid.Row="1" Grid.Column="1" Text="{Binding TextoBotao2}" Command="{Binding FazerJogadaCommand}" CommandParameter="0,1" />
+        <Button Grid.Row="1" Grid.Column="2" Text="{Binding TextoBotao3}" Command="{Binding FazerJogadaCommand}" CommandParameter="0,2" />
 
-        <Button x:Name="btn13" Grid.Row="2" Grid.Column="0" Clicked="Button_Clicked" />
-        <Button x:Name="btn14" Grid.Row="2" Grid.Column="1" Clicked="Button_Clicked" />
-        <Button x:Name="btn15" Grid.Row="2" Grid.Column="2" Clicked="Button_Clicked" />
+        <Button Grid.Row="2" Grid.Column="0" Text="{Binding TextoBotao4}" Command="{Binding FazerJogadaCommand}" CommandParameter="1,0" />
+        <Button Grid.Row="2" Grid.Column="1" Text="{Binding TextoBotao5}" Command="{Binding FazerJogadaCommand}" CommandParameter="1,1" />
+        <Button Grid.Row="2" Grid.Column="2" Text="{Binding TextoBotao6}" Command="{Binding FazerJogadaCommand}" CommandParameter="1,2" />
 
-        <Button x:Name="btn16" Grid.Row="3" Grid.Column="0" Clicked="Button_Clicked" />
-        <Button x:Name="btn17" Grid.Row="3" Grid.Column="1" Clicked="Button_Clicked" />
-        <Button x:Name="btn18" Grid.Row="3" Grid.Column="2" Clicked="Button_Clicked" />
+        <Button Grid.Row="3" Grid.Column="0" Text="{Binding TextoBotao7}" Command="{Binding FazerJogadaCommand}" CommandParameter="2,0" />
+        <Button Grid.Row="3" Grid.Column="1" Text="{Binding TextoBotao8}" Command="{Binding FazerJogadaCommand}" CommandParameter="2,1" />
+        <Button Grid.Row="3" Grid.Column="2" Text="{Binding TextoBotao9}" Command="{Binding FazerJogadaCommand}" CommandParameter="2,2" />
 
         <!-- Botão de Reiniciar -->
         <Button Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="3"
                 Text="Reiniciar Partida" FontSize="20"
                 BackgroundColor="Yellow" TextColor="Black"
                 BorderColor="Black" BorderWidth="2"
-                Margin="10" Clicked="BtnReiniciar_Clicked" />
+                Command="{Binding RestartCommand}" />
+
     </Grid>
 </ContentPage>
